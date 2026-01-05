@@ -1,0 +1,5 @@
+{
+  "name": "螢火蟲攝影模擬器 (Firefly Lens)",
+  "description": "一個互動式教學工具，讓學生通過模擬調整光圈和環境亮度（月相），學習如何拍攝完美的螢火蟲照片。",
+  "requestFramePermissions": []
+}
